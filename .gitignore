@@ -1,0 +1,8 @@
+telegram-bridge.ps1
+.env
+.env.*
+node_modules/
+.wrangler/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,241 @@
+{
+  "meta": {
+    "project": "1001-sourires",
+    "siteUrl": "https://1001-sourires.pages.dev",
+    "defaultLang": "fr",
+    "brandName": "1001 Sourires",
+    "brandFull": "Cabinet Dentaire Spécialisé en Esthétique et Implantologie",
+    "logo": "images/client/logo-mark.png",
+    "mark": "images/client/profile.jpg",
+    "theme": {
+      "ink": "#111111",
+      "inkSoft": "#1C1A17",
+      "gold": "#D4A94A",
+      "goldLight": "#F2DCA0",
+      "goldDeep": "#B98E33",
+      "cream": "#F7F1E4",
+      "sand": "#FBF7EF",
+      "text": "#3B362F",
+      "muted": "#7A7365"
+    }
+  },
+  "contact": {
+    "phone": "0551 97 78 88",
+    "phoneLink": "+213551977888",
+    "whatsapp": "+213 797 55 95 87",
+    "whatsappLink": "+213797559587",
+    "address": {
+      "fr": "75 Rue Didouche Mourad, Alger Centre, Alger 16000",
+      "ar": "75 شارع ديدوش مراد، الجزائر الوسطى، الجزائر 16000"
+    },
+    "mapsUrl": "https://maps.app.goo.gl/mwWuEv4bmG7fFztC7",
+    "instagram": "https://www.instagram.com/1001.sourires__/",
+    "email": ""
+  },
+  "hours": [
+    { "days": "monThu", "label": { "fr": "Lundi – Jeudi", "ar": "الإثنين – الخميس" }, "time": "08:00 – 21:00" },
+    { "days": "fri", "label": { "fr": "Vendredi", "ar": "الجمعة" }, "time": "14:00 – 20:00" },
+    { "days": "satSun", "label": { "fr": "Samedi – Dimanche", "ar": "السبت – الأحد" }, "time": "08:00 – 21:00" }
+  ],
+  "nav": [
+    { "id": "services", "label": { "fr": "Soins", "ar": "الخدمات" } },
+    { "id": "about", "label": { "fr": "Le cabinet", "ar": "العيادة" } },
+    { "id": "gallery", "label": { "fr": "Réalisations", "ar": "الأعمال" } },
+    { "id": "hours", "label": { "fr": "Horaires", "ar": "الأوقات" } },
+    { "id": "contact", "label": { "fr": "Contact", "ar": "اتصل بنا" } }
+  ],
+  "ui": {
+    "book": { "fr": "Prendre rendez-vous", "ar": "احجز موعدك" },
+    "call": { "fr": "Appeler", "ar": "اتصل" },
+    "whatsapp": { "fr": "WhatsApp", "ar": "واتساب" },
+    "direction": { "fr": "Itinéraire", "ar": "الاتجاهات" },
+    "langLabel": { "fr": "العربية", "ar": "Français" },
+    "menu": { "fr": "Menu", "ar": "القائمة" },
+    "close": { "fr": "Fermer", "ar": "إغلاق" },
+    "form": {
+      "title": { "fr": "Demande de rendez-vous", "ar": "طلب موعد" },
+      "subtitle": { "fr": "Votre message s'ouvre dans WhatsApp, pré-rempli. Il ne reste qu'à l'envoyer.", "ar": "سيُفتح رسالتك في واتساب جاهزة للإرسال، كل ما عليك فعله هو الضغط على إرسال." },
+      "name": { "fr": "Nom et prénom", "ar": "الاسم واللقب" },
+      "phone": { "fr": "Téléphone", "ar": "الهاتف" },
+      "service": { "fr": "Soin souhaité", "ar": "الخدمة المطلوبة" },
+      "date": { "fr": "Date souhaitée", "ar": "التاريخ المفضل" },
+      "time": { "fr": "Heure souhaitée", "ar": "الوقت المفضل" },
+      "message": { "fr": "Précisions (facultatif)", "ar": "ملاحظات (اختياري)" },
+      "submit": { "fr": "Envoyer via WhatsApp", "ar": "أرسل عبر واتساب" },
+      "note": { "fr": "Prototype de démonstration — vos informations ne sont envoyées qu'à la clinique via WhatsApp.", "ar": "نموذج تجريبي — تُرسل معلوماتك فقط إلى العيادة عبر واتساب." }
+    },
+    "placeholderService": { "fr": "Choisir un soin", "ar": "اختر خدمة" },
+    "demoBadge": { "fr": "Aperçu proposé par Anixis", "ar": "عرض مقدَّم من Anixis" }
+  },
+  "hero": {
+    "eyebrow": { "fr": "Alger Centre — Didouche Mourad", "ar": "الجزائر الوسطى — ديدوش مراد" },
+    "title": { "fr": "Le sourire qui vous ressemble", "ar": "الابتسامة التي تشبهك" },
+    "titleAccent": { "fr": "sourire", "ar": "الابتسامة" },
+    "text": {
+      "fr": "Cabinet dentaire spécialisé en esthétique, implantologie et orthodontie. Des soins précis, dans un cadre discret, au cœur d'Alger.",
+      "ar": "عيادة متخصصة في تجميل الأسنان وزراعتها وتقويمها. عناية دقيقة في إطار هادئ، في قلب الجزائر العاصمة."
+    },
+    "image": "images/stock/hero-clinic.jpg",
+    "imageAlt": { "fr": "Salle de soins lumineuse", "ar": "غرفة علاج مضيئة" },
+    "stats": [
+      { "value": "4", "label": { "fr": "spécialités", "ar": "تخصصات" } },
+      { "value": "7j/7", "label": { "fr": "ouverture", "ar": "أيام العمل" } },
+      { "value": "8h–21h", "label": { "fr": "au quotidien", "ar": "يوميًا" } }
+    ]
+  },
+  "servicesTitle": {
+    "eyebrow": { "fr": "Nos spécialités", "ar": "تخصصاتنا" },
+    "title": { "fr": "Quatre expertises, un seul cabinet", "ar": "أربع خبرات، عيادة واحدة" },
+    "text": {
+      "fr": "Tous vos soins dentaires et esthétiques réunis au même endroit, avec une équipe qui vous accompagne de la première consultation au résultat final.",
+      "ar": "كل علاجات الأسنان والتجميل في مكان واحد، مع فريق يرافقك من أول استشارة إلى النتيجة النهائية."
+    }
+  },
+  "services": [
+    {
+      "id": "implantologie",
+      "icon": "implant",
+      "image": "images/stock/implant.jpg",
+      "tag": { "fr": "Chirurgie", "ar": "جراحة" },
+      "title": { "fr": "Implantologie & chirurgie", "ar": "زراعة الأسنان والجراحة" },
+      "text": {
+        "fr": "Remplacement de dents manquantes par implants, extractions complexes réalisées en douceur, couronnes, ponts et prothèses en zircone.",
+        "ar": "تعويض الأسنان المفقودة بالزراعة، القلع المعقد بأحدث التقنيات، التيجان والجسور والتركيبات الزيركونية."
+      },
+      "items": {
+        "fr": ["Implants dentaires", "Extractions complexes", "Couronnes & ponts", "Prothèses zircone"],
+        "ar": ["زراعة الأسنان", "القلع المعقد", "التيجان والجسور", "تركيبات الزيركون"]
+      }
+    },
+    {
+      "id": "esthetique",
+      "icon": "sparkle",
+      "image": "images/stock/facettes.jpg",
+      "tag": { "fr": "Esthétique", "ar": "تجميل" },
+      "title": { "fr": "Esthétique dentaire", "ar": "تجميل الأسنان" },
+      "text": {
+        "fr": "Facettes céramiques, Hollywood Smile et blanchiment (au fauteuil ou ambulatoire), avec une simulation esthétique avant de commencer.",
+        "ar": "القشور الخزفية، هوليوود سمايل، وتبييض الأسنان (في العيادة أو المنزلي)، مع محاكاة تجميلية قبل البدء."
+      },
+      "items": {
+        "fr": ["Facettes", "Hollywood Smile", "Blanchiment", "Simulations esthétiques"],
+        "ar": ["الفينير", "هوليوود سمايل", "تبييض الأسنان", "المحاكاة التجميلية"]
+      }
+    },
+    {
+      "id": "orthodontie",
+      "icon": "align",
+      "image": "images/stock/ortho.jpg",
+      "tag": { "fr": "Soins", "ar": "علاج" },
+      "title": { "fr": "Orthodontie & soins", "ar": "التقويم والعلاجات" },
+      "text": {
+        "fr": "Aligneurs transparents et appareils classiques, détartrage, traitement des caries et bilans complets, pour adultes comme pour adolescents.",
+        "ar": "المصففات الشفافة والتقويم التقليدي، إزالة الجير، علاج التسوس والفحوصات الشاملة للكبار والمراهقين."
+      },
+      "items": {
+        "fr": ["Aligneurs transparents", "Détartrage", "Traitement des caries", "Bilans"],
+        "ar": ["المصففات الشفافة", "إزالة الجير", "علاج التسوس", "الفحوصات"]
+      }
+    },
+    {
+      "id": "visage",
+      "icon": "face",
+      "image": "images/stock/face.jpg",
+      "tag": { "fr": "Visage", "ar": "الوجه" },
+      "title": { "fr": "Esthétique du visage", "ar": "تجميل الوجه" },
+      "text": {
+        "fr": "Botox et fillers réalisés avec mesure, pour harmoniser le visage et accompagner le sourire dans sa globalité.",
+        "ar": "البوتوكس والفيلر بتوازن واعتدال، لإبراز جمال الوجه وتكامل الابتسامة بشكل طبيعي."
+      },
+      "items": {
+        "fr": ["Botox", "Fillers", "Prise en charge des patients anxieux"],
+        "ar": ["البوتوكس", "الفيلر", "مرافقة المرضى القلقين"]
+      }
+    }
+  ],
+  "about": {
+    "eyebrow": { "fr": "Le cabinet", "ar": "العيادة" },
+    "title": { "fr": "Une dentisterie attentive, à deux pas de chez vous", "ar": "طب أسنان يهتم بك، على مقربة منك" },
+    "text": {
+      "fr": "Situé au 75 rue Didouche Mourad, à Alger Centre, le cabinet 1001 Sourires réunit l'ensemble des spécialités dentaires sous un même toit. Chaque patient est reçu avec le temps nécessaire : explication claire du plan de soins, respect du seuil de douleur et solutions adaptées à son budget.",
+      "ar": "يقع مركز 1001 سمايل في 75 شارع ديدوش مراد بالجزائر الوسطى، ويجمع كل تخصصات طب الأسنان تحت سقف واحد. يستقبل كل مريض بالوقت الكافي: شرح واضح لخطة العلاج، احترام درجة الألم، وحلول مناسبة لميزانيته."
+    },
+    "points": [
+      {
+        "icon": "shield",
+        "title": { "fr": "Patients anxieux", "ar": "المرضى القلقون" },
+        "text": { "fr": "Une prise en charge douce, explications pas à pas et pauses à chaque étape.", "ar": "عناية لطيفة، شرح خطوة بخطوة، وفترات راحة عند كل مرحلة." }
+      },
+      {
+        "icon": "calendar",
+        "title": { "fr": "Horaires larges", "ar": "أوقات عمل واسعة" },
+        "text": { "fr": "Ouvert du lundi au dimanche, de 8h à 21h en semaine.", "ar": "مفتوح من الاثنين إلى الأحد، من 8 صباحًا إلى 9 ليلًا." }
+      },
+      {
+        "icon": "pin",
+        "title": { "fr": "Alger Centre", "ar": "الجزائر الوسطى" },
+        "text": { "fr": "Facilement accessible à pied ou en transport, sur Didouche Mourad.", "ar": "سهل الوصول سيرًا أو بالمواصلات، على شارع ديدوش مراد." }
+      }
+    ],
+    "image": "images/stock/reception.jpg"
+  },
+  "gallery": {
+    "eyebrow": { "fr": "Réalisations", "ar": "الأعمال" },
+    "title": { "fr": "Des exemples de soins proposés", "ar": "أمثلة على العلاجات" },
+    "text": {
+      "fr": "Les images ci-dessous sont illustratives et seront remplacées par de véritables cas cliniques du cabinet.",
+      "ar": "الصور أدناه توضيحية وستُستبدل بحالات علاجية حقيقية من العيادة."
+    },
+    "items": [
+      { "image": "images/stock/facettes.jpg", "title": { "fr": "Facettes céramiques", "ar": "قشور خزفية" }, "label": { "fr": "Esthétique", "ar": "تجميل" } },
+      { "image": "images/stock/implant.jpg", "title": { "fr": "Implants dentaires", "ar": "زراعة الأسنان" }, "label": { "fr": "Chirurgie", "ar": "جراحة" } },
+      { "image": "images/stock/ortho.jpg", "title": { "fr": "Aligneurs transparents", "ar": "مصففات شفافة" }, "label": { "fr": "Orthodontie", "ar": "تقويم" } },
+      { "image": "images/stock/smile.jpg", "title": { "fr": "Bilan & consultation", "ar": "فحص واستشارة" }, "label": { "fr": "Soins", "ar": "علاج" } }
+    ]
+  },
+  "steps": {
+    "eyebrow": { "fr": "Comment ça se passe", "ar": "كيف تسير العملية" },
+    "title": { "fr": "Du premier message à votre nouveau sourire", "ar": "من أول رسالة إلى ابتسامتك الجديدة" },
+    "items": [
+      { "n": "01", "title": { "fr": "Vous nous écrivez", "ar": "تتواصل معنا" }, "text": { "fr": "Par WhatsApp ou téléphone, en précisant le soin souhaité.", "ar": "عبر واتساب أو الهاتف، مع ذكر الخدمة المطلوبة." } },
+      { "n": "02", "title": { "fr": "Consultation & bilan", "ar": "استشارة وفحص" }, "text": { "fr": "Examen complet et explanation du plan de soins.", "ar": "فحص شامل وشرح خطة العلاج." } },
+      { "n": "03", "title": { "fr": "Vos soins", "ar": "العلاج" }, "text": { "fr": "Réalisation des soins au rythme qui vous convient.", "ar": "تنفيذ العلاج بالوتيرة التي تناسبك." } },
+      { "n": "04", "title": { "fr": "Suivi", "ar": "المتابعة" }, "text": { "fr": "Contrôles réguliers pour garder un sourire sain.", "ar": "فحوصات دورية للحفاظ على ابتسامة سليمة." } }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": { "fr": "Avis", "ar": "آراء" },
+    "title": { "fr": "Ce que disent nos patients", "ar": "ماذا يقول مرضانا" },
+    "items": [
+      { "quote": { "fr": "J'avais très peur du dentiste. L'équipe a pris le temps de tout expliquer, et mes facettes sont impeccables.", "ar": "كنت أخاف كثيرًا من طبيب الأسنان. أخذ الفريق وقتًا كافيًا لشرح كل شيء، وقشوري أصبح مثاليًا." }, "name": "Lina B.", "city": { "fr": "Alger Centre", "ar": "الجزائر الوسطى" } },
+      { "quote": { "fr": "Implant posé sans douleur et suivi sérieux. Je recommande pour le professionnalisme.", "ar": "زرعة دون ألم ومتابعة جدية. أنصح بهم لاحترافيتهم." }, "name": "Karim M.", "city": { "fr": "Bab Ezzouar", "ar": "باب الزوار" } },
+      { "quote": { "fr": "Très bon accueil, cabinet propre et moderne. Mon blanchiment a donné un résultat naturel.", "ar": "استقبال ممتاز، عيادة نظيفة وعصرية. نتيجة التبييض كانت طبيعية." }, "name": "Sarah T.", "city": { "fr": "Hydra", "ar": "حيدرة" } }
+    ],
+    "disclaimer": {
+      "fr": "Témoignages illustratifs à remplacer par de vrais avis Google.",
+      "ar": "شهادات توضيحية ستُستبدل بتقييمات حقيقية من جوجل."
+    }
+  },
+  "cta": {
+    "title": { "fr": "Prêt à retrouver le sourire ?", "ar": "مستعد لاستعادة ابتسامتك؟" },
+    "text": { "fr": "Envoyez-nous un message, nous vous proposons un créneau qui vous convient.", "ar": "أرسل لنا رسالة، وسنقترح عليك موعدًا يناسبك." }
+  },
+  "contactTitle": {
+    "eyebrow": { "fr": "Contact", "ar": "اتصل بنا" },
+    "title": { "fr": "Venir au cabinet", "ar": "زيارتنا" }
+  },
+  "footer": {
+    "note": { "fr": "Prototype réalisé par Anixis dans le cadre d'une proposition. Le contenu peut être entièrement personnalisé.", "ar": "نموذج أولي من إعداد Anixis ضمن عرض مقترح. يمكن تخصيص المحتوى بالكامل." },
+    "rights": { "fr": "Tous droits réservés.", "ar": "جميع الحقوق محفوظة." }
+  },
+  "seo": {
+    "title": {
+      "fr": "1001 Sourires — Dentiste esthétique & implantologie, Alger Centre",
+      "ar": "1001 سمايل — عيادة تجميل وزراعة الأسنان، الجزائر الوسطى"
+    },
+    "description": {
+      "fr": "Cabinet dentaire spécialisé en esthétique et implantologie au 75 rue Didouche Mourad, Alger Centre. Implants, facettes, Hollywood Smile, blanchiment, aligneurs, botox et fillers.",
+      "ar": "عيادة أسنان متخصصة في التجميل والزراعة في 75 شارع ديدوش مراد بالجزائر الوسطى. زراعة، فينير، هوليوود سمايل، تبييض، تقويم، بوتوكس وفيلر."
+    }
+  }
+}
